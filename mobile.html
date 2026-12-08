@@ -36,12 +36,13 @@ body {
 
     html, body {
       height: 100%;
+      overflow: hidden;
       margin: 0;
       font-family: 'Andika';
       background: #f5f7fa;
       color: #111;
     }
-    
+
 
     .deva {
   font-family: 'SanskritFont', 'Andika', sans-serif !important;
@@ -50,7 +51,7 @@ body {
 
 .app {
   display: flex;
-  height: 100svh; 
+  height: 100svh;
   gap: 12px;
   padding: 12px;
   box-sizing: border-box;
@@ -88,7 +89,7 @@ textarea#mainText {
       border-radius: 12px;
       padding: 10px;
       box-shadow: 0 6px 18px rgba(20,30,50,0.06);
-      position: relative; 
+      position: relative;
     }
 
     .controls { display: flex; flex-direction: column; gap: 8px; }
@@ -198,19 +199,19 @@ textarea#mainText {
 .jumpBtn,
 .smallBtn {
   display: flex !important;
-  align-items: center !important;     
-  justify-content: center !important; 
+  align-items: center !important;
+  justify-content: center !important;
   box-sizing: border-box !important;
   padding: 0 !important;
   margin: 0 !important;
   line-height: 1 !important;
   text-align: center !important;
-  min-width: 44px !important;   
-  height: 44px !important;      
+  min-width: 44px !important;
+  height: 44px !important;
   gap: 0 !important;
   overflow: hidden !important;
   vertical-align: middle !important;
-  font-size: 16px !important;  
+  font-size: 16px !important;
 }
 
 .jumpBtn > * ,
@@ -383,16 +384,16 @@ body.dark .btn { background: #111 !important; color: #fff !important; border-col
   transform: translateX(0.6px);
 }
     .theme-toggle {
-  outline: none;          
-  box-shadow: none;       
-  -webkit-tap-highlight-color: transparent; 
+  outline: none;
+  box-shadow: none;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .theme-toggle:focus,
 .theme-toggle:active {
   outline: none;
   box-shadow: none;
-  background-color: inherit; 
+  background-color: inherit;
 }
 
 
@@ -436,7 +437,7 @@ body.dark .btn { background: #111 !important; color: #fff !important; border-col
     }
   }
 body.dark #settingsPopup { background: #0b0b0b; color: #fff; border-color: #222; }
-  
+
 .keyboard, .key, .key span, .jumpBtn {
   font-family: inherit;
 }
@@ -456,7 +457,7 @@ body.dark #settingsPopup { background: #0b0b0b; color: #fff; border-color: #222;
 
 
 #spaceBtn {
-  flex-shrink: 0 !important;   
+  flex-shrink: 0 !important;
 }
 
 
@@ -467,16 +468,16 @@ textarea::-webkit-scrollbar {
 
 .rows::-webkit-scrollbar-track,
 textarea::-webkit-scrollbar-track {
-  background: transparent;      
+  background: transparent;
   border-radius: 10px;
-  box-shadow: inset 0 0 0 10px #ffffff; 
+  box-shadow: inset 0 0 0 10px #ffffff;
 }
 
 .rows::-webkit-scrollbar-thumb,
 textarea::-webkit-scrollbar-thumb {
   background: #c2c2c2;
   border-radius: 10px;
-  border: 2px solid #ffffff;    
+  border: 2px solid #ffffff;
 }
 
 .rows::-webkit-scrollbar-thumb:hover,
@@ -492,7 +493,7 @@ textarea {
 
 body.dark .rows::-webkit-scrollbar-track,
 body.dark textarea::-webkit-scrollbar-track {
-  box-shadow: inset 0 0 0 10px #000;   
+  box-shadow: inset 0 0 0 10px #000;
 }
 
 body.dark .rows::-webkit-scrollbar-thumb,
@@ -778,7 +779,7 @@ body.dark textarea {
   align-items: center;
   justify-content: center;
 
-  font-size: 20px;            
+  font-size: 20px;
   line-height: 1;
   user-select: none;
 
@@ -832,7 +833,7 @@ body.dark textarea {
 
 .saveActions {
   display: flex;
-  flex-direction: row;   
+  flex-direction: row;
   align-items: center;
   gap: 6px;
 }
@@ -941,7 +942,7 @@ body.dark {
 }
 
 #saveBtn {
-  position: static; 
+  position: static;
   margin: 0;
   width: 42px;
   height: 42px;
@@ -963,15 +964,15 @@ body.dark {
 
 
 #snowToggleBtn {
-  position: absolute;          
-  top: 10px;                   
-  right: 60px;                 
+  position: absolute;
+  top: 10px;
+  right: 60px;
 }
 
 #snowToggleBtn {
   position: absolute !important;
   top: 10px !important;
-  right: 60px !important; 
+  right: 60px !important;
 }
 
 #saveBtn {
@@ -984,9 +985,9 @@ body.dark {
 
 #saveBtn,
 #snowToggleBtn {
-  width: 25px !important;    
+  width: 25px !important;
   height: 25px !important;
-  padding: 0;       
+  padding: 0;
   font-size: 15px;
 
   display: flex;
@@ -994,7 +995,7 @@ body.dark {
   justify-content: center;
 }
 .textBtns {
-  top: -5px !important; 
+  top: -5px !important;
     right: -10px;
 }
 
@@ -1052,7 +1053,7 @@ body.dark .textBtns::before {
 
 #snowToggleBtn {
   position: relative;
-  left: -73px;  
+  left: -73px;
 }
 
 
@@ -1061,8 +1062,8 @@ body.dark #saveBtn,
 body.dark #snowToggleBtn {
   border-radius: 50%;
 
-  background: #111111;          
-  border: 1px solid #2b2b2b;    
+  background: #111111;
+  border: 1px solid #2b2b2b;
   color: #ffffff;
 
   box-shadow:
@@ -1087,11 +1088,11 @@ body.dark #snowToggleBtn {
 }
 
 body:not(.dark) #snowToggleBtn {
-  background-color: #4a90e2; 
+  background-color: #4a90e2;
 }
 
 body:not(.dark) #saveBtn {
-  background-color: #55ad66; 
+  background-color: #55ad66;
 }
 
 
@@ -1339,7 +1340,7 @@ body:not(.dark) #capsBtn.caps-green::after {
   min-height: 46px !important;
   max-height: 46px !important;
 
-  flex: 0 0 46px !important; 
+  flex: 0 0 46px !important;
   padding: 0 !important;
   box-sizing: border-box !important;
 }
@@ -1364,7 +1365,7 @@ body:not(.dark) #capsBtn.caps-green::after {
   border-radius: 16px;
   transition: background 0.2s, border 0.2s, box-shadow 0.2s;
   pointer-events: none;
-  z-index: 10001; 
+  z-index: 10001;
   background: rgba(0, 0, 0, 0.85);
   border: 1px solid #222222;
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
@@ -1402,29 +1403,91 @@ body.dark .keyboard {
 }
 
 
-
-/* сама кнопка */
-#backspaceBtn {
-  width: 64px;        /* шире обычных */
-  height: 44px;       /* такая же высота, как у остальных */
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-/* SVG-картинка */
 #backspaceBtn .icon-img,
-#backspaceBtn .icon-fallback {
-  width: 26px;        /* размер иконки */
-  height: 26px;
+#backspaceIcon {
+  width: 25px !important;
+  height: 25px !important;
+  max-width: none !important;
+  max-height: none !important;
+  display: block;
+  object-fit: contain;
 }
 
-/* если нужно чуть опустить иконку */
-#backspaceBtn .icon-img,
-#backspaceBtn .icon-fallback {
-  transform: translateY(2px);
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+
+.caret {
+  width: 1px;
+  position: absolute;
+  pointer-events: none;
+  z-index: 1000;
+  animation: blink 1s step-start infinite;
+  transition: background-color 0.2s ease;
 }
 
+@keyframes blink {
+  0%, 50%, 100% { opacity: 1; }
+  25%, 75% { opacity: 0; }
+}
+
+body:not(.dark) .caret {
+  background-color: #000;
+}
+
+body.dark .caret {
+  background-color: #fff;
+}
+
+#snowToggleBtn {
+  display: none;
+}
+
+body.winter #snowToggleBtn {
+  display: flex !important;
+}
+
+.textBtns {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  overflow: visible;
+  pointer-events: auto;
+  z-index: 10002;
+}
+
+.textBtns::before {
+  content: "";
+  position: absolute;
+
+  top: -20px;
+  right: -1px;
+  left: auto;
+
+  width: 50px;
+  height: 45px;
+
+  border-radius: 16px;
+
+  transition:
+    width 0.2s ease,
+    background 0.2s ease,
+    border 0.2s ease,
+    box-shadow 0.2s ease;
+
+  pointer-events: none;
+  z-index: 10001;
+}
+
+.textBtns:has(#snowToggleBtn[style*="display: flex"])::before {
+  width: 84px;
+}
+
+.textBtns:has(#snowToggleBtn[style*="display: none"])::before {
+  width: 50px;
+}
 
   </style>
 </head>
@@ -1437,7 +1500,9 @@ body.dark .keyboard {
             spellcheck="false"
             autocapitalize="off"
             autocomplete="off"
-            autocorrect="off"></textarea>
+            autocorrect="off">
+  </textarea>
+
 
   <div class="textBtns">
 <div id="saveBtn" aria-label="Save" title="Save">
@@ -1482,7 +1547,7 @@ body.dark .keyboard {
               <input type="checkbox" id="allowPhysical"> lock system keyboard
             </label>
 
-           
+
             <button class="btn icon-btn" id="settingsBtn" title="Настройки" aria-label="Настройки">
               <img class="icon-img" src="icons//settings.svg" alt="settings" decoding="async" draggable="false"
                    onload="this.style.display='inline-block';" onerror="this.style.display='none'">
@@ -1502,7 +1567,7 @@ body.dark .keyboard {
               </svg>
             </button>
 
-            <button class="btn icon-btn" id="backspaceBtn" title="Backspace / delete" aria-label="Backspace">
+            <button class="btn icon-btn" id="backspaceBtn" title="Backspace / delete" aria-label="Backspace" onclick="virtualBackspace()">
               <img class="icon-img" src="icons//backspace.svg" alt="backspace" decoding="async" draggable="false"
                    onload="this.style.display='inline-block'; this.parentNode.querySelector('.icon-fallback-back').style.display='none';"
                    onerror="this.style.display='none'; this.parentNode.querySelector('.icon-fallback-back').style.display='inline-block'">
@@ -1545,7 +1610,7 @@ body.dark .keyboard {
   <button class="btn jumpBtn smallBtn" data-row="1" title=""></button>
   <button class="btn jumpBtn smallBtn" data-row="14" title="Scroll to row 7"></button>
   <button class="btn jumpBtn smallBtn" data-row="27" title="Scroll to row 9"></button>
-  <button class="btn icon-btn" id="spaceBtn" title="Space" aria-label="Space">
+  <button class="btn icon-btn" id="spaceBtn" title="Space" aria-label="Space" onclick="virtualSpace()">
     <img class="icon-img" src="icons//space.svg" alt="space" decoding="async" draggable="false"
          onload="this.style.display='inline-block'; this.parentNode.querySelector('.icon-fallback-space').style.display='none';"
          onerror="this.style.display='none'; this.parentNode.querySelector('.icon-fallback-space').style.display='inline-block'">
@@ -1635,21 +1700,21 @@ body.dark .keyboard {
           down: ['pointerdown'],
           move: ['pointermove'],
           up:   ['pointerup','pointercancel'],
-          click:['pointerdown'] 
+          click:['pointerdown']
         };
       } else if (supportsTouch) {
         return {
           down: ['touchstart'],
           move: ['touchmove'],
           up:   ['touchend','touchcancel'],
-          click:['touchstart'] 
+          click:['touchstart']
         };
       } else {
         return {
           down: ['mousedown'],
           move: ['mousemove'],
           up:   ['mouseup'],
-          click:['mousedown'] 
+          click:['mousedown']
         };
       }
     })();
@@ -1697,7 +1762,7 @@ body.dark .keyboard {
     ['т','т᷉ ','д','д᷉ ','н'],
     ['п','п᷉ ','б','б᷉ ','м'],
     ['й','р','л','в'],
-    ['щ','ш','с','х'],
+    ['щ','ш','с','х','ԉ','кш'],
     ['•','‿','⁀','ɐ'],
     ['ԑ̆ ','о̆ '],
 
@@ -1714,13 +1779,12 @@ body.dark .keyboard {
     ['1','2','3','4','5','6'],
     ['7','8','9','0'],
 
-
-  ['➀','➁','➂','➃','➄','➅'],
-  ['➆', '❕', '`','°','√','*'],
-  ['^','+','=','≠','≥','±'],
-  ['~','≈','|','/'],
-  ['[',']','{','}','<','>'],
-  ['←','→','↓','↑','↙','↗']
+    ['➀','➁','➂','➃','➄','➅'],
+    ['➆', '❕', '`','°','√','*'],
+    ['^','+','=','≠','≥','±'],
+    ['~','≈','|','/'],
+    ['[',']','{','}','<','>'],
+    ['←','→','↓','↑','↙','↗']
 
 
   ];
@@ -1954,7 +2018,7 @@ body.dark .keyboard {
 
 (function attachSmartTap(button, value) {
   const MOVE_THRESHOLD = 8;
-  let start = null;  
+  let start = null;
   let moved = false;
 
   addPointerListeners(button, 'down', (ev) => {
@@ -2044,7 +2108,7 @@ body.dark .keyboard {
 
   (function() {
   const btns = document.querySelectorAll('.key');
-  const re = /[\u0900-\u097F]/; 
+  const re = /[\u0900-\u097F]/;
 
   btns.forEach(b => {
     const t = (b.textContent || '').trim();
@@ -2125,7 +2189,7 @@ function updateJumpButtons() {
 
         const n = parseInt(btn.dataset.targetRow || btn.dataset.row, 10);
         if (isNaN(n)) return;
-        const idx = Math.max(0, n - 1); 
+        const idx = Math.max(0, n - 1);
         const rowEl = rowsContainer.children[idx];
         if (!rowEl) return;
 
@@ -2156,90 +2220,80 @@ function updateJumpButtons() {
   }
 }
 
-  function applyKeyboardProhibitMode() {
+function installPhysicalBlock() {
+  if (!mainText || mainText.__physicalBlock) return;
+
+  const allowNav = new Set([
+    'ArrowLeft','ArrowRight','ArrowUp','ArrowDown',
+    'Tab','Home','End','PageUp','PageDown',
+    'Shift','Control','Alt','Meta','CapsLock','Escape'
+  ]);
+
+  function onKeyDown(e) {
     try {
-      const prohibit = !!(allowPhysical && allowPhysical.checked);
-      if (!mainText) return;
-      if (prohibit) {
-        mainText.setAttribute('inputmode', 'none');
-        mainText.readOnly = true;
-        const blurOnFocus = (e) => { e.preventDefault(); mainText.blur(); };
-        mainText.__blurOnFocus = blurOnFocus;
-        try {
-          mainText.addEventListener('focus', blurOnFocus, { passive: false });
-        } catch(e) {
-          try { mainText.addEventListener('focus', blurOnFocus, false); } catch(e){}
-        }
-        mainText.blur();
-      } else {
-        mainText.removeAttribute('inputmode');
-        mainText.readOnly = false;
-        if (mainText.__blurOnFocus) {
-          try { mainText.removeEventListener('focus', mainText.__blurOnFocus); } catch(e){}
-          delete mainText.__blurOnFocus;
-        }
+      if (!(allowPhysical && allowPhysical.checked)) return;
+      if (allowNav.has(e.key)) return;
+      if (e.isTrusted) {
+        e.preventDefault();
+        e.stopImmediatePropagation && e.stopImmediatePropagation();
       }
-      saveAll();
-    } catch (e) { console.error('applyKeyboardProhibitMode error', e); }
+    } catch (err) {}
   }
 
-  try {
-    if (allowPhysical) {
-      allowPhysical.addEventListener('change', function () {
-        try { applyKeyboardProhibitMode(); } catch (e) {}
-      });
-    }
-  } catch (e) {}
-
-  try {
-    if (copyBtn) copyBtn.addEventListener('click', async function () {
-      try {
-        if (navigator.clipboard && mainText) {
-          await navigator.clipboard.writeText(mainText.value);
-          const prev = copyBtn.innerHTML;
-          copyBtn.textContent = '✓';
-          setTimeout(() => { copyBtn.innerHTML = prev; }, 900);
-        } else if (mainText) {
-          mainText.select();
-          document.execCommand('copy');
-        }
-      } catch (e) {
-        console.error('copy failed', e);
+  function onBeforeInput(e) {
+    try {
+      if (allowPhysical && allowPhysical.checked && e.isTrusted) {
+        e.preventDefault();
+        e.stopImmediatePropagation && e.stopImmediatePropagation();
       }
-    }, { passive: true });
-  } catch (e) {}
+    } catch (err) {}
+  }
 
-  try {
-    if (backspaceBtn) backspaceBtn.addEventListener('click', function () {
-      try {
-        const ta = mainText;
-        if (!ta) return;
-        const prohibit = !!(allowPhysical && allowPhysical.checked);
-        const start = (typeof ta.selectionStart === 'number') ? ta.selectionStart : ta.value.length;
-        const end = (typeof ta.selectionEnd === 'number') ? ta.selectionEnd : start;
-        if (prohibit) ta.readOnly = false;
-        if (start === end) {
-          if (start > 0) {
-            const newPos = start - 1;
-            ta.value = ta.value.slice(0, newPos) + ta.value.slice(end);
-            try { setSelectionSafe(ta, newPos, newPos); } catch (e) {}
-          }
-        } else {
-          ta.value = ta.value.slice(0, start) + ta.value.slice(end);
-          try { setSelectionSafe(ta, start, start); } catch (e) {}
-        }
-        ta.dispatchEvent(new Event('input', { bubbles: true }));
-        ta.dispatchEvent(new Event('change', { bubbles: true }));
-        if (prohibit) ta.readOnly = true;
-      } catch (e) { console.error('backspace handler error', e); }
-    }, { passive: true });
-  } catch (e) {}
+  function onPaste(e) {
+    try {
+      if (allowPhysical && allowPhysical.checked && e.isTrusted) {
+        e.preventDefault();
+        e.stopImmediatePropagation && e.stopImmediatePropagation();
+      }
+    } catch (err) {}
+  }
 
+  mainText.addEventListener('keydown', onKeyDown, true);
+  mainText.addEventListener('beforeinput', onBeforeInput, true);
+  mainText.addEventListener('paste', onPaste, true);
+
+  mainText.__physicalBlock = { onKeyDown, onBeforeInput, onPaste };
+}
+
+function removePhysicalBlock() {
+  if (!mainText || !mainText.__physicalBlock) return;
+  const h = mainText.__physicalBlock;
   try {
-    if (spaceBtn) spaceBtn.addEventListener('click', function () {
-      try { insertAtCursor(' '); } catch (e) {}
-    }, { passive: true });
+    mainText.removeEventListener('keydown', h.onKeyDown, true);
+    mainText.removeEventListener('beforeinput', h.onBeforeInput, true);
+    mainText.removeEventListener('paste', h.onPaste, true);
   } catch (e) {}
+  delete mainText.__physicalBlock;
+}
+
+function applyKeyboardProhibitMode() {
+  if (!mainText || !allowPhysical) return;
+
+  const lock = allowPhysical.checked;
+
+  if (lock) {
+    mainText.readOnly = true;
+    mainText.setAttribute('inputmode', 'none');
+    mainText.blur();
+  } else {
+    mainText.readOnly = false;
+    mainText.removeAttribute('inputmode');
+  }
+
+  saveAll();
+}
+
+
 
   try {
     (function setupCapsButton() {
@@ -2374,7 +2428,7 @@ function updateJumpButtons() {
         settingsPopup.classList.add('hidden');
         settingsPopup.setAttribute('aria-hidden', 'true');
       }
-     
+
 
     });
 
@@ -2400,7 +2454,7 @@ function updateJumpButtons() {
       },
       'sa': {
         overrides: {
-          '3': { targetRow: 3, label: '' },
+          '3': { targetRow: 3, label: 'ф' },
           '14': { targetRow: 12, label: 'ॢ' },
           '27': { targetRow: 14, label: '१' }
         },
@@ -2434,7 +2488,7 @@ function updateJumpButtons() {
 
         jumpBtns.forEach(btn => {
           try {
-            const baseRow = btn.dataset.row; 
+            const baseRow = btn.dataset.row;
             if (!baseRow) return;
 
             const ov = (cfg && cfg.overrides && cfg.overrides[baseRow]) ? cfg.overrides[baseRow] : null;
@@ -2502,24 +2556,24 @@ function updateJumpButtons() {
           ['अ','आ','इ','ई','उ','ऊ'],
           ['ऋ','ॠ','ऌ','ऌ२'],
           ['ए','ऐ','ओ','औ','ं','ः'],
+          ['्','ा','ि','ी','ु','ू'],
+          ['ृ','ॄ','ॢ','ॢ२','े','ै'],
+          ['ो','ौ','।','॥','ऽ','ँ'],
           ['क','ख','ग','घ','ङ'],
           ['च','छ','ज','झ','ञ'],
           ['ट','ठ','ड','ढ','ण'],
           ['त','थ','द','ध','न'],
           ['प','फ','ब','भ','म'],
           ['य','र','ल','व'],
-          ['श','ष','स'],
-          ['ह','ळ','क्ष'],
-          ['्','ा','ि','ी','ु','ू'],
-          ['ृ','ॄ','ॢ','ॢ२','े','ै'],
-          ['ो','ौ','।','॥','ऽ','ँ'],
+          ['श','ष','स','ह'],
+          ['ळ','क्ष'],
           ['०','१','२','३','४','५'],
           ['६','७','८','९'],
         ];
         window.currentLayoutKey = 'sa';
       } else if (key === 'russian') {
 
-        currentLayout = KEYS_DEF; 
+        currentLayout = KEYS_DEF;
         window.currentLayoutKey = 'russian';
       } else {
         currentLayout = null;
@@ -2542,8 +2596,6 @@ langSelect.addEventListener('blur', () => {
   settingsPopup.classList.add('hidden');
 });
 
-
-
     (function restoreSettings() {
       try {
         const savedLang = localStorage.getItem(STORAGE_LANG);
@@ -2554,7 +2606,6 @@ langSelect.addEventListener('blur', () => {
         setLayoutByKey(effective);
       } catch (e) { console.warn(e); }
     })();
-
 
     document.querySelectorAll('.jumpBtn').forEach(btn => {
       try {
@@ -2579,7 +2630,7 @@ langSelect.addEventListener('blur', () => {
 (function(){
   const langBtn = document.getElementById('langBtn');
   const langSelect = document.getElementById('langSelect');
-  const langSheet = document.getElementById('langSheet'); 
+  const langSheet = document.getElementById('langSheet');
   const settingsPopup = document.getElementById('settingsPopup');
 
   if (!langSelect) return;
@@ -2658,139 +2709,21 @@ langSelect.addEventListener('blur', () => {
 })();
 </script>
 
-
 <script>
+(function () {
+  const desktopQuery = window.matchMedia("(min-width: 901px)");
 
-const REDIRECT_URL = "./index.html";
-const LS_KEY = "device_choice_saved";        
-
-
-function isMobileDevice() {
-  return /Android|iPhone|iPad|iPod|Opera Mini|IEMobile|Mobile|Windows Phone/i.test(navigator.userAgent);
-}
-
-if (!isMobileDevice() && localStorage.getItem(LS_KEY) === "redirect") {
-  window.location.href = REDIRECT_URL;
-}
-
-if (!isMobileDevice() && localStorage.getItem(LS_KEY) === "closed") {
-}
-else if (!isMobileDevice()) {
-
-
-if (!isMobileDevice()) {
-
-  const overlay = document.createElement("div");
-  overlay.id = "pc-block-overlay";
-  overlay.style.cssText = `
-    position: fixed;
-    inset: 0;
-    background: white;
-    z-index: 999999;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-family: system-ui, sans-serif;
-  `;
-
-const logoWrap = document.createElement("div");
-logoWrap.style.cssText = `
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    width: 100%;
-    margin-top: 0px;     
-    margin-bottom: 2px; 
-`;
-
-
-const logoImg = document.createElement("img");
-logoImg.src = "icons//infoIcon.svg";   
-logoImg.style.cssText = `
-    width: 110px;
-    height: auto;
-    display: block;
-    margin: 0 auto;            
-`;
-
-logoWrap.appendChild(logoImg);
-overlay.appendChild(logoWrap);
-
-
-
-
-  const btnClose = document.createElement("button");
-  btnClose.textContent = "✖";
-  btnClose.style.cssText = `
-    position: absolute;
-    top: 16px;
-    right: 16px;
-    padding: 10px 16px;
-    font-size: 16px;
-    border-radius: 20px;
-    border: 1px solid transparent;
-    background: white;
-    color: #242424;
-    cursor: pointer;
-  `;
-  btnClose.onclick = () => {
-  if (checkboxRemember.checked) {
-    localStorage.setItem(LS_KEY, "closed");  
-  }
-  overlay.remove();
-};
-
-
-
-
-  const goBtn = document.createElement("button");
-  goBtn.textContent = "Перейти на версию для компьютеров";
-  goBtn.style.cssText = `
-    padding: 16px 24px;
-    font-size: 20px;
-    border-radius: 40px;
-    background: #242424;
-    border: none;
-    color: white;
-    cursor: pointer;
-    margin-top: 20px;
-  `;
-  goBtn.onclick = () => {
-    if (checkboxRemember.checked) {
-      localStorage.setItem(LS_KEY, "redirect");
+  function redirectIfDesktop(e) {
+    if (e.matches) {
+      window.location.replace("./index.html");
     }
-    window.location.href = REDIRECT_URL;
-  };
+  }
 
+  redirectIfDesktop(desktopQuery);
 
-  const checkboxLabel = document.createElement("label");
-  checkboxLabel.style.cssText = `
-    margin-top: 24px;
-    font-size: 18px;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    color: #242424;
-  `;
-
-  const checkboxRemember = document.createElement("input");
-  checkboxRemember.type = "checkbox";
-
-  checkboxLabel.appendChild(checkboxRemember);
-  checkboxLabel.appendChild(document.createTextNode("Запомнить выбор"));
-
-
-  overlay.appendChild(btnClose);
-  overlay.appendChild(goBtn);
-  overlay.appendChild(checkboxLabel);
-
-  document.body.appendChild(overlay);
-}
-}
+  desktopQuery.addEventListener("change", redirectIfDesktop);
+})();
 </script>
-
 
 <style>
   #snowCanvas {
@@ -2807,27 +2740,22 @@ overlay.appendChild(logoWrap);
 
 <script>
 (function() {
-
     const canvas = document.createElement("canvas");
     canvas.id = "snowCanvas";
     document.body.appendChild(canvas);
-
     const ctx = canvas.getContext("2d");
     const DPR = window.devicePixelRatio || 1;
-
     let flakes = [];
 
-function targetFlakes() {
-  const base = Math.floor((canvas.width * canvas.height) / 6000);
+    function targetFlakes() {
+      const base = Math.floor((canvas.width * canvas.height) / 6000);
 
-  const isMobileOrTablet =
-    window.matchMedia('(pointer: coarse)').matches ||
-    (navigator.maxTouchPoints && navigator.maxTouchPoints > 0);
+      const isMobileOrTablet =
+        window.matchMedia('(pointer: coarse)').matches ||
+        (navigator.maxTouchPoints && navigator.maxTouchPoints > 0);
 
-  return isMobileOrTablet ? Math.floor(base / 5) : base;
-}
-
-
+      return isMobileOrTablet ? Math.floor(base / 5) : base;
+    }
 
     function resizeCanvas() {
         const w = window.innerWidth;
@@ -2853,8 +2781,8 @@ function targetFlakes() {
             x: Math.random() * w,
             y: Math.random() * h,
 
-            r: 1.5 + Math.random() * 3.5,   
-            vy: 0.6 + Math.random() * 1.4,  
+            r: 1.5 + Math.random() * 3.5,
+            vy: 0.6 + Math.random() * 1.4,
 
             vx: -0.2 + Math.random() * 0.4,
 
@@ -2870,10 +2798,15 @@ function targetFlakes() {
         const dark = document.body.classList.contains("dark");
         return dark
             ? `rgba(255,255,255,${alpha})`
-            : `rgba(160,210,255,${alpha})`; 
+            : `rgba(160,210,255,${alpha})`;
     }
 
     function loop() {
+        if (document.hidden || canvas.style.display === 'none') {
+            setTimeout(() => requestAnimationFrame(loop), 300);
+            return;
+        }
+
         const w = canvas.width / DPR;
         const h = canvas.height / DPR;
 
@@ -2914,7 +2847,7 @@ function targetFlakes() {
 
 <script>
 (function(){
-  const LS_KEY = 'snow_editor_saves_v1'; 
+  const LS_KEY = 'snow_editor_saves_v1';
   const LIMIT = 20;
 
   const textarea = document.getElementById('mainText');
@@ -2948,7 +2881,7 @@ function targetFlakes() {
       left.innerHTML = `<strong>${escapeHtml(it.name)}</strong><div class="saveMeta">${new Date(it.date).toLocaleString()}</div>`;
 
       const right = document.createElement('div');
-      right.classList.add('saveActions'); 
+      right.classList.add('saveActions');
 
       const openBtn = document.createElement('button');
       openBtn.className = 'openSave';
@@ -3076,7 +3009,7 @@ function targetFlakes() {
 
 <div id="langSheet" class="lang-sheet hidden">
   <div class="lang-sheet-box">
-    <div class="lang-item" data-lang="ru">
+    <div class="lang-item" data-lang="russian">
       <span>Кириллица</span>
       <span class="radio"></span>
     </div>
@@ -3120,7 +3053,7 @@ function targetFlakes() {
     let start = null;
     let moved = false;
 
-    const MOVE_THRESHOLD = 12; // px
+    const MOVE_THRESHOLD = 12;
     const LONGPRESS_MS = 700;
 
     function onDown(ev) {
@@ -3128,7 +3061,10 @@ function targetFlakes() {
       start = { x: (ev.clientX || (ev.touches && ev.touches[0] && ev.touches[0].clientX)) || 0,
                 y: (ev.clientY || (ev.touches && ev.touches[0] && ev.touches[0].clientY)) || 0,
                 t: Date.now() };
-      try { ev.preventDefault && ev.preventDefault(); } catch(e){}
+if (!mainText.contains(ev.target)) {
+  ev.preventDefault && ev.preventDefault();
+}
+
     }
 
     function onMove(ev) {
@@ -3213,8 +3149,6 @@ addTapHandler(item, function (ev) {
 })();
 </script>
 
-
-
 <script>
 (function () {
   const btn = document.getElementById('snowToggleBtn');
@@ -3222,34 +3156,324 @@ addTapHandler(item, function (ev) {
 
   const KEY = 'snow_enabled';
 
+  function isWinterPeriod() {
+    const now = new Date();
+    const month = now.getMonth() + 1;
+    const day = now.getDate();
+
+    return (
+      (month === 12) ||
+      (month === 1) ||
+      (month === 2 && day <= 29)
+    );
+  }
+
   function getCanvas() {
     return document.getElementById('snowCanvas');
   }
 
+  function updateSeason() {
+    const winter = isWinterPeriod();
+
+    if (winter) {
+      btn.style.display = 'flex';
+
+      const canvas = getCanvas();
+      if (canvas) {
+        const enabled = localStorage.getItem(KEY) !== '0';
+        canvas.style.display = enabled ? 'block' : 'none';
+      }
+
+    } else {
+      btn.style.display = 'none';
+
+      const canvas = getCanvas();
+      if (canvas) {
+        canvas.style.display = 'none';
+      }
+    }
+  }
+
   function setSnow(on) {
     const canvas = getCanvas();
-    if (!canvas) return;
 
-    canvas.style.display = on ? 'block' : 'none';
+    if (canvas) {
+      canvas.style.display =
+        isWinterPeriod() && on ? 'block' : 'none';
+    }
+
     btn.classList.toggle('off', !on);
     localStorage.setItem(KEY, on ? '1' : '0');
   }
 
-  const enabled = localStorage.getItem(KEY) !== '0';
-  setSnow(enabled);
+  btn.addEventListener('click', function () {
+    if (!isWinterPeriod()) return;
 
-  btn.addEventListener('click', () => {
     const canvas = getCanvas();
     if (!canvas) return;
 
     const isOn = canvas.style.display !== 'none';
     setSnow(!isOn);
   });
+
+  updateSeason();
+
+  setInterval(updateSeason, 60 * 60 * 1000);
+})();
+</script>
+
+<script>
+(function () {
+  const mainText = document.getElementById('mainText');
+  const allowPhysical = document.getElementById('allowPhysical');
+if (mainText) {
+  const openKeyboardHandler = function (ev) {
+    try {
+      if (allowPhysical && !allowPhysical.checked) {
+        try { mainText.removeAttribute('inputmode'); } catch (e) {}
+        try { mainText.readOnly = false; } catch (e) {}
+        try { mainText.focus(); } catch (e) {}
+      }
+    } catch (err) { console.error('openKeyboardHandler error', err); }
+  };
+
+  if (window.PointerEvent) {
+    mainText.addEventListener('pointerup', openKeyboardHandler, { passive: true });
+    mainText.addEventListener('pointerdown', openKeyboardHandler, { passive: true });
+  } else {
+    mainText.addEventListener('touchend', openKeyboardHandler, { passive: true });
+    mainText.addEventListener('click', openKeyboardHandler, { passive: true });
+  }
+}
+
+  if (!mainText || !allowPhysical) return;
+
+  function installPhysicalBlock() {
+    if (mainText.__physicalBlock) return;
+
+    const allowNav = new Set([
+      'ArrowLeft','ArrowRight','ArrowUp','ArrowDown',
+      'Tab','Home','End','PageUp','PageDown',
+      'Shift','Control','Alt','Meta','CapsLock','Escape'
+    ]);
+
+    function onKeyDown(e) {
+      if (!allowPhysical.checked) return;
+
+      if (allowNav.has(e.key)) return;
+
+      if (e.isTrusted) {
+        e.preventDefault();
+        e.stopPropagation();
+      }
+    }
+
+    mainText.addEventListener('keydown', onKeyDown, true);
+    mainText.__physicalBlock = { onKeyDown };
+  }
+
+  function removePhysicalBlock() {
+    const h = mainText.__physicalBlock;
+    if (!h) return;
+    mainText.removeEventListener('keydown', h.onKeyDown, true);
+    delete mainText.__physicalBlock;
+  }
+
+  function applyKeyboardProhibitMode() {
+    if (allowPhysical.checked) {
+      installPhysicalBlock();
+    } else {
+      removePhysicalBlock();
+    }
+  }
+
+  allowPhysical.addEventListener('change', applyKeyboardProhibitMode);
+
 })();
 </script>
 
 
 
+<script>
+(function () {
+  const ta = document.getElementById('mainText');
+  if (!ta) return;
 
+  function restore(start, end) {
+    requestAnimationFrame(() => {
+      ta.focus();
+      ta.setSelectionRange(start, end);
+    });
+  }
+
+  window.virtualSpace = function () {
+    const s = ta.selectionStart;
+    const e = ta.selectionEnd;
+    const v = ta.value;
+
+    ta.value = v.slice(0, s) + ' ' + v.slice(e);
+    restore(s + 1, s + 1);
+  };
+
+  window.virtualBackspace = function () {
+    let s = ta.selectionStart;
+    let e = ta.selectionEnd;
+    const v = ta.value;
+
+    if (s !== e) {
+      ta.value = v.slice(0, s) + v.slice(e);
+    } else if (s > 0) {
+      ta.value = v.slice(0, s - 1) + v.slice(s);
+      s--;
+    }
+
+    restore(s, s);
+  };
+})();
+</script>
+
+
+
+<script>
+(function () {
+  const ta = document.getElementById('mainText');
+  if (!ta) return;
+  function safeInsertText(text) {
+    try {
+      const origBlur = ta.__blurOnFocus || null;
+      const origReadOnly = ta.readOnly;
+
+      if (origBlur) {
+        try { ta.removeEventListener('focus', origBlur); } catch (e) {}
+      }
+
+      try { ta.readOnly = false; } catch (e) {}
+
+      const start = (typeof ta.selectionStart === 'number') ? ta.selectionStart : ta.value.length;
+      const end   = (typeof ta.selectionEnd   === 'number') ? ta.selectionEnd   : start;
+
+      ta.value = ta.value.slice(0, start) + text + ta.value.slice(end);
+      const newPos = start + String(text).length;
+
+      requestAnimationFrame(() => {
+        try {
+          ta.focus();
+          ta.setSelectionRange(newPos, newPos);
+        } catch (e) {}
+      });
+
+      try { ta.dispatchEvent(new Event('input', { bubbles: true })); } catch (e) {}
+      try { ta.dispatchEvent(new Event('change', { bubbles: true })); } catch (e) {}
+
+      setTimeout(() => {
+        try { ta.readOnly = !!origReadOnly; } catch (e) {}
+        if (origBlur) {
+          try { ta.addEventListener('focus', origBlur, { passive: false }); } catch (e) {
+            try { ta.addEventListener('focus', origBlur); } catch (e2) {}
+          }
+        }
+      }, 40);
+    } catch (err) {
+      console.error('safeInsertText error', err);
+    }
+  }
+
+  Array.from(document.querySelectorAll('.key')).forEach(btn => {
+    if (!btn || btn.classList.contains('empty')) return;
+
+    btn.addEventListener('pointerup', function (ev) {
+      try {
+        ev.stopImmediatePropagation();
+        ev.preventDefault();
+      } catch (e) {}
+
+      const value = (btn.dataset && btn.dataset.value) ? btn.dataset.value : (btn.textContent || '').trim();
+      if (value == null) return;
+      safeInsertText(value);
+    }, { capture: true, passive: false });
+
+    btn.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Enter' || ev.key === ' ') {
+        try { ev.preventDefault(); ev.stopImmediatePropagation(); } catch (e) {}
+        const value = (btn.dataset && btn.dataset.value) ? btn.dataset.value : (btn.textContent || '').trim();
+        safeInsertText(value);
+      }
+    });
+  });
+})();
+</script>
+
+<script>
+(function () {
+  const ta = document.getElementById('mainText');
+  const lock = document.getElementById('allowPhysical');
+  if (!ta || !lock) return;
+
+  const isMobile = () =>
+    /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+
+  function enforceLock() {
+    if (lock.checked) {
+      ta.readOnly = true;
+      ta.blur();
+    } else {
+      ta.readOnly = false;
+    }
+  }
+
+  ta.addEventListener('focus', () => {
+    if (lock.checked) {
+      ta.blur();
+    }
+  });
+
+  ta.addEventListener('touchstart', e => {
+    if (lock.checked) e.preventDefault();
+  }, { passive: false });
+
+  ta.addEventListener('mousedown', e => {
+    if (lock.checked) e.preventDefault();
+  });
+
+  lock.addEventListener('change', () => {
+    enforceLock();
+  });
+
+  enforceLock();
+})();
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const copyBtn = document.getElementById('copyBtn');
+  const mainText = document.getElementById('mainText');
+
+  if (!copyBtn || !mainText) return;
+
+  copyBtn.addEventListener('click', () => {
+    const text = mainText.value;
+    if (!text) return;
+
+    const tmp = document.createElement('textarea');
+    tmp.value = text;
+
+    tmp.style.position = 'fixed';
+    tmp.style.top = '-1000px';
+    tmp.style.left = '0';
+    tmp.setAttribute('readonly', '');
+
+    document.body.appendChild(tmp);
+    tmp.focus();
+    tmp.select();
+
+    document.execCommand('copy');
+
+    document.body.removeChild(tmp);
+
+    copyBtn.classList.add('toggle-active');
+    setTimeout(() => copyBtn.classList.remove('toggle-active'), 300);
+  });
+});
+</script>
 </body>
 </html>
